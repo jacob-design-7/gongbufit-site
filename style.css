@@ -302,7 +302,7 @@ footer {
 
 footer a { color: var(--text-secondary); }
 
-/* 통신판매업자 표시(전자상거래법) */
+/* 운영자 표시 — 디디운처럼 운영자와 문의 메일만(판매자 정보는 스토어가 보여 준다) */
 footer .biz { margin: 12px 0 0; font-size: 12px; line-height: 1.7; }
 
 @media (max-width: 520px) {
